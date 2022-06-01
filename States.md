@@ -19,12 +19,11 @@ This is the initial state for the functions day.
 
 We have two files in `R`:
 
-- `ussie_package.R`
-- `matches.R`
+Files:
 
-And one file in `tests/testthat`:
-
-- `test-matches.R`
+- `R/ussie_package.R`
+- `R/matches.R`
+- `tests/testthat/test-matches.R`
 
 In `DESCRIPTION`:
 
