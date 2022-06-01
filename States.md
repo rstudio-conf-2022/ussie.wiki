@@ -15,7 +15,7 @@ Both of these functions take a single argument, `state`. You can get the availab
 
 ## 2.1.1
 
-This is the initial state for the functions day.
+This is the initial state for the functions day. 
 
 We have two files in `R`:
 
@@ -26,6 +26,21 @@ And one file in `tests/testthat`:
 
 - `test-matches.R`
 
+In `DESCRIPTION`:
+
+```
+Imports: 
+    dplyr,
+    tibble
+Suggests:
+    engsoccerdata,
+    conflicted,
+    knitr,
+    rmarkdown,
+    roxygen2,
+    testthat (>= 3.0.0)
+```
+
 ### Tasks
 
 1. `usethis::use_package("rlang")`
@@ -35,3 +50,9 @@ And one file in `tests/testthat`:
 ### Result
 
 `R CMD CHECK` will be happy.
+
+## 2.1.2
+
+We have some files to be templated in:
+
+- `R/
