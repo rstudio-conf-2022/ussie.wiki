@@ -66,7 +66,9 @@ We have some files to be templated in:
 1. `usethis::use_package("utils")`
 1. see that `devtools::check()` is happy
 1. go through new code, why we have to use these tricks
-1. exercise: write up `uss_countries()` and `uss_get_matches()` in vignette
+1. exercise:
+ - use function from `columns.R` in `test-matches.R` 
+ - write up `uss_countries()` and `uss_get_matches()` in vignette
 
 ### Result
 
