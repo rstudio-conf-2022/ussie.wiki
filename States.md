@@ -62,7 +62,7 @@ We have some files to be templated in:
 
 1. `usethis::use_package("engsoccerdata")` (import rather than suggest)
 1. run `devtools::check()`, we get a `NOTE`
-1. template in new files, see that `devtools::check()` is almost happy
+1. `btt22::btt_get("2.1.2"), see that `devtools::check()` is almost happy
 1. `usethis::use_package("utils")`
 1. see that `devtools::check()` is happy
 1. go through new code, why we have to use these tricks
