@@ -1,5 +1,3 @@
-# 2.2
-
 ## 2.2.1
 
 Files to be templated in:
