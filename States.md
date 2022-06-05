@@ -91,7 +91,7 @@ Files to be templated in:
  - uncomment `expect_error()`
  - uncomment `expect_identical()` calls for components of error object
  - uncomment snapshot
- - uncomment test for return value
+ - add test for return value
 
 ### Result
 
