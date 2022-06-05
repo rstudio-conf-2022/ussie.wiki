@@ -97,3 +97,31 @@ Files to be templated in:
 
 - we have two new internal functions: `validate_data_frame()` and `validate_cols()`.
 - `R CMD CHECK` will be happy.
+
+## 2.2.2
+
+Files to be templated in:
+
+- `R/utils-testing.R`
+
+### Tasks
+
+1. In `test-validate.R` show that partial matching on `$` is not noted.
+1. Add `local_warn_partial_match()` to the top of each test block.
+1. See that it catches partial matches.
+
+### Result
+
+- we have two new internal functions: `validate_data_frame()` and `validate_cols()`.
+- `R CMD CHECK` will be happy.
+
+## 2.2.3
+
+*No* files to be templated in.
+
+### Tasks
+
+1. Add validate-functions to `uss_make_matches()`, `uss_get_matches()`.
+1. Fortify testing:
+  - Add error tests for `uss_make_matches()`, `uss_get_matches()`.
+  - Add snapshot tests for `uss_make_matches()`.
