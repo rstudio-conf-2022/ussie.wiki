@@ -48,3 +48,8 @@ Files to be templated in:
 1. Fortify testing:
   - Add error tests for `uss_make_matches()`, `uss_get_matches()`.
   - Add snapshot tests for `uss_make_matches()`.
+
+### Result
+
+- more-robust testing
+- `R CMD CHECK` will be happy
