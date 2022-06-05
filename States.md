@@ -76,3 +76,24 @@ We have some files to be templated in:
 - `R CMD CHECK` will be happy.
 
 ## 2.2.1
+
+Files to be templated in:
+
+- `R/validate.R`
+- `tests/testthat/test-validate.R`
+
+### Tasks
+
+1. walk through `validate_data_frame()`
+1. uncomment `expect_snapshot_error()`, show what happens when snapshot is created, changes
+1. exercise:
+- fill out `validate_cols()` progressively. In tests for `validate_cols()`:
+ - uncomment `expect_error()`
+ - uncomment `expect_identical()` calls for components of error object
+ - uncomment snapshot
+ - uncomment test for return value
+
+### Result
+
+- we have two new internal functions: `validate_data_frame()` and `validate_cols()`.
+- `R CMD CHECK` will be happy.
