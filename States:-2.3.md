@@ -121,16 +121,45 @@ result <-
 
 ## 2.3.6 Exercise
 
+Template in files:
+
+- `R/points.R` 
+- `R/seasons.R`
+- `tests/testthat/test-points.R`
+- `tests/testthat/test-seasons.R`
+
 ### Tasks
+
+1. walk through code, emphasizing use of function as an argument
+1. add new function, `uss_make_seasons_final()`:
+
+  - add minimal roxygen at top
+  - change `mutate()` to `summarise()`
+  - add treatment for `date`
+  - change `cumsum()` to `sum()` 
 
 ### Result
 
+- we have three new exported functions: `uss_points()`, `uss_make_seasons_cumulative()`, `uss_make_seasons_final()`
 - `R CMD CHECK` will be happy.
 
 ## 2.3.7 Curly-Curly
 
+Template in files:
+
+- `R/plot.R` 
+- `R/snapshot.R`
+- `tests/testthat/test-plot.R`
+
 ### Tasks
+
+1. Walk through code, esp. snapshot code.
+1. Add argument `aes_y = .data$wins` to `uss_plot_seasons_tiers()`, use `{{}}` to handle.
+1. time permitting
+  1. change one of the colors ever-so-slightly
+  1. run the snapshot tests
 
 ### Result
 
+- we can use an expression to specify the y-aesthetic
 - `R CMD CHECK` will be happy.
