@@ -4,7 +4,7 @@
 
 ### Tasks
 
-- exercise: 
+1. exercise: 
  - add `...` to formals of `uss_get_matches()`
  - use `...` in `dplyr::filter()` for resuts
  - add to documentation (`#' @inheritParams dplyr::filter`)
@@ -22,9 +22,9 @@
 
 ### Tasks
 
-- walk through code, tests
-- `usethis::use_import_from("rlang", ".env")`
-- in `make_teams_matches()`:
+1. walk through code, tests
+1. `usethis::use_import_from("rlang", ".env")`
+1. in `make_teams_matches()`:
 
   ```r
   at_home <- FALSE
@@ -50,7 +50,7 @@
 
 ### Tasks
 
-- in `make_teams_matches()`:
+1. in `make_teams_matches()`:
 
   ```r
   # do this also with teams_matches_home
@@ -71,7 +71,7 @@
 
 ### Tasks
 
-- in `make_teams_matches()`:
+1. in `make_teams_matches()`:
 
   ```r
   name_of_at_home <- "at_home"
@@ -89,9 +89,35 @@
 
 ## 2.3.5 `across()`
 
+*No* files to be templated in.
+
 ### Tasks
 
+In `make_teams_matches()`:
+
+1. discuss use of `dplyr::select()` and `dplyr::all_of()`
+1. add `dplyr::arrange()` step
+1. rerun tests
+1. accept change in snapshot
+
+```r
+result <-
+  teams_matches_home |>
+  dplyr::bind_rows(teams_matches_visitor) |>
+  dplyr::select(dplyr::all_of(cols_teams_matches())) |>
+  dplyr::arrange(
+    dplyr::across(
+      dplyr::all_of(
+        c("country", "tier", "season", "team", "date")
+      )
+    )
+  )
+```
+
 ### Result
+
+- We get 
+- `R CMD CHECK` will be happy.
 
 ## 2.3.6 Exercise
 
@@ -99,8 +125,12 @@
 
 ### Result
 
+- `R CMD CHECK` will be happy.
+
 ## 2.3.7 Curly-Curly
 
 ### Tasks
 
 ### Result
+
+- `R CMD CHECK` will be happy.
