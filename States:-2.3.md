@@ -17,13 +17,49 @@
 
 ## 2.3.2 Use the pronouns
 
+- `R/teams-matches.R`
+- `tests/testthat/test-teams-matches.R`
+
 ### Tasks
+
+- walk through code, tests
+- `usethis::use_import_from("rlang", ".env")`
+- in `make_teams_matches()`:
+
+  ```r
+  name_of_at_home <- "at_home"
+  at_home <- FALSE
+  teams_matches_visitor <-
+    data_matches |>
+    dplyr::rename(
+      team = "visitor",
+      opponent = "home",
+      goals_against = "goals_home",
+      goals_for = "goals_visitor"
+    ) |>
+    dplyr::mutate("{name_of_at_home}" := .env$at_home)
+  ```
 
 ### Result
 
+- we have some very contrived code
+- `R CMD CHECK` will be happy.
+
 ## 2.3.3 Splice `!!!`
 
+*No* files to be templated in.
+
 ### Tasks
+
+- in `make_teams_matches()`:
+
+  ```r
+  # do this also with teams_matches_home
+  teams_matches_visitor <-
+    data_matches |>
+    dplyr::rename(!!!rename_visitor()) |>
+    dplyr::mutate("{name_of_at_home}" := .env$at_home)
+  ```
 
 ### Result
 
