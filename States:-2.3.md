@@ -27,7 +27,6 @@
 - in `make_teams_matches()`:
 
   ```r
-  name_of_at_home <- "at_home"
   at_home <- FALSE
   teams_matches_visitor <-
     data_matches |>
@@ -37,12 +36,12 @@
       goals_against = "goals_home",
       goals_for = "goals_visitor"
     ) |>
-    dplyr::mutate("{name_of_at_home}" := .env$at_home)
+    dplyr::mutate(at_home = .env$at_home)
   ```
 
 ### Result
 
-- we have some very contrived code
+- we have some contrived code
 - `R CMD CHECK` will be happy.
 
 ## 2.3.3 Splice `!!!`
@@ -58,16 +57,35 @@
   teams_matches_visitor <-
     data_matches |>
     dplyr::rename(!!!rename_visitor()) |>
+    dplyr::mutate(at_home = .env$at_home)
+  ```
+
+### Result
+
+- we have cleaner code
+- `R CMD CHECK` will be happy.
+
+## 2.3.4 Naming new columns
+
+*No* files to be templated in.
+
+### Tasks
+
+- in `make_teams_matches()`:
+
+  ```r
+  name_of_at_home <- "at_home"
+  at_home <- FALSE
+  teams_matches_visitor <-
+    data_matches |>
+    dplyr::rename(!!!rename_visitor()) |>
     dplyr::mutate("{name_of_at_home}" := .env$at_home)
   ```
 
 ### Result
 
-## 2.3.4 Naming new columns
-
-### Tasks
-
-### Result
+- we have some very contrived code
+- `R CMD CHECK` will be happy.
 
 ## 2.3.5 `across()`
 
