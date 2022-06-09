@@ -31,7 +31,8 @@ Files to be templated in:
 
 ### Tasks
 
-1. In `test-validate.R` show that partial matching on `$` is not noted.
+1. `usethis::use_package("withr")`
+1. `tests/testthat/test-validate.R` show that partial matching on `$` is not noted.
 1. Add `local_warn_partial_match()` to the top of each test block.
 1. See that it catches partial matches.
 
@@ -42,7 +43,9 @@ Files to be templated in:
 
 ## 2.2.3
 
-*No* files to be templated in.
+*No* files to be templated in. 
+
+👈 note for Ian: we are here in the branch-building process
 
 ### Tasks
 
