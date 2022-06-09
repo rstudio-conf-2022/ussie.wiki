@@ -7,14 +7,16 @@ Files to be templated in:
 
 ### Tasks
 
-1. walk through `validate_data_frame()`
-1. uncomment `expect_snapshot_error()`, show what happens when snapshot is created, changes
+1. `usethis::use_package("cli")`
+1. `R/validate.R`: walk through `validate_data_frame()`
+1. `tests/testthat/test-validate.R`: uncomment `expect_snapshot_error()`, show what happens when snapshot is created, changes
 1. exercise:
-- fill out `validate_cols()` progressively. In tests for `validate_cols()`:
- - uncomment `expect_error()`
- - uncomment `expect_identical()` calls for components of error object
- - uncomment snapshot
- - add test for return value
+  - `R/validate.R`: fill out `validate_cols()` progressively. 
+  - `tests/testthat/test-validate.R`: In tests for `validate_cols()`:
+    - uncomment `expect_error()`
+    - uncomment `expect_identical()` calls for components of error object
+    - uncomment snapshot
+    - add test for return value
 
 ### Result
 
