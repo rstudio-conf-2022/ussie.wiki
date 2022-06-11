@@ -8,10 +8,10 @@ Files to be templated in:
 ### Tasks
 
 1. exercise:
- - `tests/testthat/test-get-matches.R`: uncomment `expect_error()`
- - see that the test fails
- - `R/get-matches.R`: add call to `rlang::arg_match()` for `country`
- - see that all tests pass
+  - `tests/testthat/test-get-matches.R`: uncomment `expect_error()`
+  - see that the test fails
+  - `R/get-matches.R`: add call to `rlang::arg_match()` for `country`
+  - see that all tests pass
 1. `usethis::use_package("cli")`
 1. `R/validate.R`: walk through `validate_data_frame()`
 1. `tests/testthat/test-validate.R`: uncomment `expect_snapshot_error()`, show what happens when snapshot is created, changes
